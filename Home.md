@@ -1,6 +1,10 @@
 Welcome to the CobblemonSpawns wiki!
 
-For now the wiki is very simple.
+Easy Usage
+
+Editable Keybinds for GUI and Debug View
+GUI: I
+Debug View: N
 
 To create an area using the "Area Selection Tool", under the tools tab of creative:
 * Right click 1st point
@@ -9,7 +13,9 @@ To create an area using the "Area Selection Tool", under the tools tab of creati
 * Use "/area gui" to edit y-bounds if necessary.
 * Use "/area debug" to see areas and their information int the world!
 
-To manually create an area and other commands:
+------------------------
+Manual Usage
+
 */area add_ to make a new area
 
 *area remove_ to remove an area
@@ -19,6 +25,4 @@ To manually create an area and other commands:
 *area addpokemon_ to add a Pokémon and its properties to an area
 
 *area removepokemon_ to remove a Pokémon from an area
-
-That’s it! In the next major update there will be a screen to do all of that without commands!
 
